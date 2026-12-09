@@ -1,0 +1,87 @@
+{
+  "name": "CanadaSpends Minimal Finance (OpenDesignMD)",
+  "dataColors": [
+    "#335B6B",
+    "#932F2F",
+    "#364153",
+    "#A9A79F",
+    "#5B7C8A",
+    "#7A6F66",
+    "#B84A4A",
+    "#4A6B78",
+    "#BEDBFF"
+  ],
+  "background": "#FAF9F5",
+  "foreground": "#272727",
+  "tableAccent": "#932F2F",
+  "good": "#335B6B",
+  "neutral": "#4A5565",
+  "bad": "#932F2F",
+  "maximum": "#932F2F",
+  "center": "#A9A79F",
+  "minimum": "#335B6B",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Georgia",
+      "color": "#272727"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#272727"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#272727"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#4A5565"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E5E7EB" } },
+            "radius": 4
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#272727" } },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FAF9F5" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

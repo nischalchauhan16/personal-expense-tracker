@@ -1,0 +1,236 @@
+transaction_id,transaction_date,description,amount,transaction_type,category,source_reference
+TXN-2026-0001,2026/01/22,BESCOM ELECTRICITY BILL,"1,244.73",expense,,raw_expenses.csv:row_001
+TXN-2026-0002,25-Jan-2026,  AIRTEL FIBER BROADBAND  ,854.01,Expense,,raw_expenses.csv:row_002
+TXN-2026-0003,2026-01-09,INDANE GAS REFILL,920.93,expense,,raw_expenses.csv:row_003
+TXN-2026-0004,05/01/2026,JIO POSTPAID MOBILE,634.34,Expense,,raw_expenses.csv:row_004
+TXN-2026-0005,2026/01/19,  NETFLIX MONTHLY PLAN  ,649.00,expense,,raw_expenses.csv:row_005
+TXN-2026-0006,04-Jan-2026,SPOTIFY PREMIUM,119.00,Expense,,raw_expenses.csv:row_006
+TXN-2026-0007,2026-01-20,YOUTUBE PREMIUM,149.00,expense,,raw_expenses.csv:row_007
+TXN-2026-0008,15/01/2026,  ICLOUD STORAGE PLAN  ,219.00,Expense,,raw_expenses.csv:row_008
+TXN-2026-0009,2026/01/02,bigbasket grocery order,516.51,expense,,raw_expenses.csv:row_009
+TXN-2026-0010,18-Jan-2026,DMART SUPERMARKET,1392.83,expense,,raw_expenses.csv:row_010
+TXN-2026-0011,2026-01-24,DMART SUPERMARKET,1459.84,EXPENSE,,raw_expenses.csv:row_011
+TXN-2026-0012,09/01/2026,RELIANCE SMART BAZAAR,933.54,expense,,raw_expenses.csv:row_012
+TXN-2026-0013,2026/01/27,BLINKIT FRESH MART,614.65,expense,,raw_expenses.csv:row_013
+TXN-2026-0014,24-Jan-2026,dmart supermarket,1141.66,expense,,raw_expenses.csv:row_014
+TXN-2026-0015,2026-01-06,STARBUCKS COFFEE,340.29,EXPENSE,,raw_expenses.csv:row_015
+TXN-2026-0016,05/01/2026,STARBUCKS COFFEE,305.97,expense,,raw_expenses.csv:row_016
+TXN-2026-0017,2026/01/13,SWIGGY FOOD DELIVERY,693.07,expense,,raw_expenses.csv:row_017
+TXN-2026-0018,27-Jan-2026,STARBUCKS COFFEE,292.17,expense,,raw_expenses.csv:row_018
+TXN-2026-0019,2026-01-19,social cafe dinner,774.83,EXPENSE,,raw_expenses.csv:row_019
+TXN-2026-0020,04/01/2026,HPCL FUEL STATION,1119.23,expense,,raw_expenses.csv:row_020
+TXN-2026-0021,2026/01/20,METRO RAIL CARD RECHARGE,396.14,expense,,raw_expenses.csv:row_021
+TXN-2026-0022,03-Jan-2026,UBER TRIP CITY,391.28,expense,,raw_expenses.csv:row_022
+TXN-2026-0023,2026-01-04,METRO RAIL CARD RECHARGE,727.66,EXPENSE,,raw_expenses.csv:row_023
+TXN-2026-0024,14/01/2026,amazon retail purchase,992.05,expense,,raw_expenses.csv:row_024
+TXN-2026-0025,2026/01/07,MYNTRA APPAREL,1465.70,expense,,raw_expenses.csv:row_025
+TXN-2026-0026,23-Jan-2026,FLIPKART ONLINE ORDER,968.52,expense,,raw_expenses.csv:row_026
+TXN-2026-0027,2026-01-22,CLOVE HEALTH CLINIC,564.26,EXPENSE,,raw_expenses.csv:row_027
+TXN-2026-0028,07/01/2026,CLOVE HEALTH CLINIC,980.73,expense,,raw_expenses.csv:row_028
+TXN-2026-0029,2026/01/07,pvr cinemas tickets,657.36,expense,,raw_expenses.csv:row_029
+TXN-2026-0030,22-Jan-2026,BOOKMYSHOW EVENT,966.12,expense,,raw_expenses.csv:row_030
+TXN-2026-0031,2026-01-31 23:55:00,SWIGGY MONTH END DINNER,495.00,expense,,raw_expenses.csv:row_031
+TXN-2026-0032,2026-01-01 00:05:00,METRO RAIL FIRST DAY PASS,250.00,expense,,raw_expenses.csv:row_032
+TXN-2026-0033,2026-01-18,LOCAL BAZAAR POS 9921,340.00,expense,,raw_expenses.csv:row_033
+TXN-2026-0034,14-Jan-2026,AMAZON RETAIL REFUND ORDER,-420.00, refund ,,raw_expenses.csv:row_034
+TXN-2026-0035,2026-01-24,SWIGGY ORDER CANCELLATION REFUND,195.50,REFUND,,raw_expenses.csv:row_035
+TXN-2026-0036,09/02/2026,BESCOM ELECTRICITY BILL,1990.00,Expense,,raw_expenses.csv:row_036
+TXN-2026-0037,2026/02/03,AIRTEL FIBER BROADBAND,844.81,expense,,raw_expenses.csv:row_037
+TXN-2026-0038,03-Feb-2026,  INDANE GAS REFILL  ,1020.76,Expense,,raw_expenses.csv:row_038
+TXN-2026-0039,2026-02-14,JIO POSTPAID MOBILE,552.55,expense,,raw_expenses.csv:row_039
+TXN-2026-0040,08/02/2026,NETFLIX MONTHLY PLAN,649.00,Expense,,raw_expenses.csv:row_040
+TXN-2026-0041,2026/02/20,  SPOTIFY PREMIUM  ,119.00,expense,,raw_expenses.csv:row_041
+TXN-2026-0042,24-Feb-2026,YOUTUBE PREMIUM,149.00,Expense,,raw_expenses.csv:row_042
+TXN-2026-0043,2026-02-12,ICLOUD STORAGE PLAN,219.00,expense,,raw_expenses.csv:row_043
+TXN-2026-0044,22/02/2026,dmart supermarket,1248.92,expense,,raw_expenses.csv:row_044
+TXN-2026-0045,2026/02/06,RELIANCE SMART BAZAAR,710.51,expense,,raw_expenses.csv:row_045
+TXN-2026-0046,25-Feb-2026,DMART SUPERMARKET,1335.92,expense,,raw_expenses.csv:row_046
+TXN-2026-0047,2026-02-25,BLINKIT FRESH MART,472.29,EXPENSE,,raw_expenses.csv:row_047
+TXN-2026-0048,13/02/2026,RELIANCE SMART BAZAAR,655.38,expense,,raw_expenses.csv:row_048
+TXN-2026-0049,2026/02/18,dmart supermarket,1240.92,expense,,raw_expenses.csv:row_049
+TXN-2026-0050,05-Feb-2026,SWIGGY FOOD DELIVERY,297.12,expense,,raw_expenses.csv:row_050
+TXN-2026-0051,2026-02-27,ZOMATO DINING ORDER,682.31,EXPENSE,,raw_expenses.csv:row_051
+TXN-2026-0052,14/02/2026,SWIGGY FOOD DELIVERY,427.52,expense,,raw_expenses.csv:row_052
+TXN-2026-0053,2026/02/18,SOCIAL CAFE DINNER,901.41,expense,,raw_expenses.csv:row_053
+TXN-2026-0054,23-Feb-2026,swiggy food delivery,620.81,expense,,raw_expenses.csv:row_054
+TXN-2026-0055,2026-02-26,STARBUCKS COFFEE,459.47,EXPENSE,,raw_expenses.csv:row_055
+TXN-2026-0056,11/02/2026,SWIGGY FOOD DELIVERY,457.82,expense,,raw_expenses.csv:row_056
+TXN-2026-0057,2026/02/02,SOCIAL CAFE DINNER,1603.82,expense,,raw_expenses.csv:row_057
+TXN-2026-0058,18-Feb-2026,METRO RAIL CARD RECHARGE,680.98,expense,,raw_expenses.csv:row_058
+TXN-2026-0059,2026-02-22,uber trip city,253.41,EXPENSE,,raw_expenses.csv:row_059
+TXN-2026-0060,06/02/2026,OLA CAB RIDE,254.61,expense,,raw_expenses.csv:row_060
+TXN-2026-0061,2026/02/19,OLA CAB RIDE,463.26,expense,,raw_expenses.csv:row_061
+TXN-2026-0062,21-Feb-2026,AMAZON RETAIL PURCHASE,1082.10,expense,,raw_expenses.csv:row_062
+TXN-2026-0063,2026-02-05,AMAZON RETAIL PURCHASE,2261.74,EXPENSE,,raw_expenses.csv:row_063
+TXN-2026-0064,09/02/2026,myntra apparel,903.32,expense,,raw_expenses.csv:row_064
+TXN-2026-0065,2026/02/04,CLOVE HEALTH CLINIC,577.09,expense,,raw_expenses.csv:row_065
+TXN-2026-0066,04-Feb-2026,1MG MEDICINE ORDER,1082.61,expense,,raw_expenses.csv:row_066
+TXN-2026-0067,2026-02-26,BOWLING LOUNGE WEEKEND,688.03,EXPENSE,,raw_expenses.csv:row_067
+TXN-2026-0068,17/02/2026,BOWLING LOUNGE WEEKEND,1262.79,expense,,raw_expenses.csv:row_068
+TXN-2026-0069,2026-02-28 23:55:00,SWIGGY MONTH END DINNER,505.00,expense,,raw_expenses.csv:row_069
+TXN-2026-0070,2026-02-01 00:05:00,METRO RAIL FIRST DAY PASS,250.00,expense,,raw_expenses.csv:row_070
+TXN-2026-0071,2026-02-18,SHARMA GENERAL COUNTER,520.00,expense,,raw_expenses.csv:row_071
+TXN-2026-0072,22/02/2026,NEIGHBOURHOOD FAIR BOOTH,615.00,expense,,raw_expenses.csv:row_072
+TXN-2026-0073,2026/02/14,AMAZON RETAIL REFUND ORDER,420.00, refund ,,raw_expenses.csv:row_073
+TXN-2026-0074,24-Feb-2026,SWIGGY ORDER CANCELLATION REFUND,195.50,REFUND,,raw_expenses.csv:row_074
+TXN-2026-0075,2026-03-07,BESCOM ELECTRICITY BILL,"1,444.57",expense,,raw_expenses.csv:row_075
+TXN-2026-0076,21/03/2026,AIRTEL FIBER BROADBAND,883.63,Expense,,raw_expenses.csv:row_076
+TXN-2026-0077,2026/03/08,  INDANE GAS REFILL  ,"1,039.34",expense,,raw_expenses.csv:row_077
+TXN-2026-0078,25-Mar-2026,JIO POSTPAID MOBILE,636.97,Expense,,raw_expenses.csv:row_078
+TXN-2026-0079,2026-03-24,NETFLIX MONTHLY PLAN,649.00,expense,,raw_expenses.csv:row_079
+TXN-2026-0080,11/03/2026,  SPOTIFY PREMIUM  ,119.00,Expense,,raw_expenses.csv:row_080
+TXN-2026-0081,2026/03/14,YOUTUBE PREMIUM,149.00,expense,,raw_expenses.csv:row_081
+TXN-2026-0082,23-Mar-2026,ICLOUD STORAGE PLAN,219.00,Expense,,raw_expenses.csv:row_082
+TXN-2026-0083,2026-03-16,BLINKIT FRESH MART,629.81,EXPENSE,,raw_expenses.csv:row_083
+TXN-2026-0084,05/03/2026,reliance smart bazaar,689.97,expense,,raw_expenses.csv:row_084
+TXN-2026-0085,2026/03/12,BIGBASKET GROCERY ORDER,441.67,expense,,raw_expenses.csv:row_085
+TXN-2026-0086,20-Mar-2026,DMART SUPERMARKET,858.30,expense,,raw_expenses.csv:row_086
+TXN-2026-0087,2026-03-24,BIGBASKET GROCERY ORDER,1070.04,EXPENSE,,raw_expenses.csv:row_087
+TXN-2026-0088,04/03/2026,DMART SUPERMARKET,1817.59,expense,,raw_expenses.csv:row_088
+TXN-2026-0089,2026/03/04,starbucks coffee,423.96,expense,,raw_expenses.csv:row_089
+TXN-2026-0090,23-Mar-2026,STARBUCKS COFFEE,415.92,expense,,raw_expenses.csv:row_090
+TXN-2026-0091,2026-03-25,ZOMATO DINING ORDER,848.08,EXPENSE,,raw_expenses.csv:row_091
+TXN-2026-0092,09/03/2026,SOCIAL CAFE DINNER,1434.62,expense,,raw_expenses.csv:row_092
+TXN-2026-0093,2026/03/08,SOCIAL CAFE DINNER,744.33,expense,,raw_expenses.csv:row_093
+TXN-2026-0094,13-Mar-2026,hpcl fuel station,1010.04,expense,,raw_expenses.csv:row_094
+TXN-2026-0095,2026-03-29,HPCL FUEL STATION,1269.71,EXPENSE,,raw_expenses.csv:row_095
+TXN-2026-0096,03/03/2026,UBER TRIP CITY,293.00,expense,,raw_expenses.csv:row_096
+TXN-2026-0097,2026/03/27,METRO RAIL CARD RECHARGE,730.84,expense,,raw_expenses.csv:row_097
+TXN-2026-0098,08-Mar-2026,FLIPKART ONLINE ORDER,839.55,expense,,raw_expenses.csv:row_098
+TXN-2026-0099,2026-03-06,decathlon sports gear,1135.16,EXPENSE,,raw_expenses.csv:row_099
+TXN-2026-0100,16/03/2026,MYNTRA APPAREL,1248.90,expense,,raw_expenses.csv:row_100
+TXN-2026-0101,2026/03/16,AMAZON RETAIL PURCHASE,2025.64,expense,,raw_expenses.csv:row_101
+TXN-2026-0102,03-Mar-2026,AMAZON RETAIL PURCHASE,1721.68,expense,,raw_expenses.csv:row_102
+TXN-2026-0103,2026-03-04,AMAZON RETAIL PURCHASE,2256.42,EXPENSE,,raw_expenses.csv:row_103
+TXN-2026-0104,07/03/2026,apollo pharmacy,516.68,expense,,raw_expenses.csv:row_104
+TXN-2026-0105,2026/03/08,1MG MEDICINE ORDER,993.07,expense,,raw_expenses.csv:row_105
+TXN-2026-0106,07-Mar-2026,PVR CINEMAS TICKETS,607.38,expense,,raw_expenses.csv:row_106
+TXN-2026-0107,2026-03-10,BOOKMYSHOW EVENT,1144.89,EXPENSE,,raw_expenses.csv:row_107
+TXN-2026-0108,2026-03-31 23:55:00,SWIGGY MONTH END DINNER,515.00,expense,,raw_expenses.csv:row_108
+TXN-2026-0109,2026-03-01 00:05:00,METRO RAIL FIRST DAY PASS,250.00,expense,,raw_expenses.csv:row_109
+TXN-2026-0110,2026-03-18,MISC CASH VENDOR 14,275.50,expense,,raw_expenses.csv:row_110
+TXN-2026-0111,2026-03-14,AMAZON RETAIL REFUND ORDER,-420.00, refund ,,raw_expenses.csv:row_111
+TXN-2026-0112,24/03/2026,SWIGGY ORDER CANCELLATION REFUND,195.50,REFUND,,raw_expenses.csv:row_112
+TXN-2026-0113,2026/04/16,  BESCOM ELECTRICITY BILL  ,"1,470.82",expense,,raw_expenses.csv:row_113
+TXN-2026-0114,24-Apr-2026,AIRTEL FIBER BROADBAND,990.46,Expense,,raw_expenses.csv:row_114
+TXN-2026-0115,2026-04-19,INDANE GAS REFILL,999.28,expense,,raw_expenses.csv:row_115
+TXN-2026-0116,17/04/2026,  JIO POSTPAID MOBILE  ,529.96,Expense,,raw_expenses.csv:row_116
+TXN-2026-0117,2026/04/11,NETFLIX MONTHLY PLAN,649.00,expense,,raw_expenses.csv:row_117
+TXN-2026-0118,08-Apr-2026,SPOTIFY PREMIUM,119.00,Expense,,raw_expenses.csv:row_118
+TXN-2026-0119,2026-04-03,  YOUTUBE PREMIUM  ,149.00,expense,,raw_expenses.csv:row_119
+TXN-2026-0120,20/04/2026,ICLOUD STORAGE PLAN,219.00,Expense,,raw_expenses.csv:row_120
+TXN-2026-0121,2026/04/25,BIGBASKET GROCERY ORDER,743.01,expense,,raw_expenses.csv:row_121
+TXN-2026-0122,20-Apr-2026,BIGBASKET GROCERY ORDER,911.09,expense,,raw_expenses.csv:row_122
+TXN-2026-0123,2026-04-03,DMART SUPERMARKET,1895.09,EXPENSE,,raw_expenses.csv:row_123
+TXN-2026-0124,29/04/2026,bigbasket grocery order,611.40,expense,,raw_expenses.csv:row_124
+TXN-2026-0125,2026/04/23,BIGBASKET GROCERY ORDER,1307.67,expense,,raw_expenses.csv:row_125
+TXN-2026-0126,05-Apr-2026,RELIANCE SMART BAZAAR,1529.33,expense,,raw_expenses.csv:row_126
+TXN-2026-0127,2026-04-20,ZOMATO DINING ORDER,626.44,EXPENSE,,raw_expenses.csv:row_127
+TXN-2026-0128,15/04/2026,SWIGGY FOOD DELIVERY,584.70,expense,,raw_expenses.csv:row_128
+TXN-2026-0129,2026/04/10,starbucks coffee,337.19,expense,,raw_expenses.csv:row_129
+TXN-2026-0130,09-Apr-2026,STARBUCKS COFFEE,354.37,expense,,raw_expenses.csv:row_130
+TXN-2026-0131,2026-04-23,ZOMATO DINING ORDER,659.58,EXPENSE,,raw_expenses.csv:row_131
+TXN-2026-0132,12/04/2026,HPCL FUEL STATION,1439.67,expense,,raw_expenses.csv:row_132
+TXN-2026-0133,2026/04/02,UBER TRIP CITY,314.15,expense,,raw_expenses.csv:row_133
+TXN-2026-0134,04-Apr-2026,uber trip city,344.30,expense,,raw_expenses.csv:row_134
+TXN-2026-0135,2026-04-06,METRO RAIL CARD RECHARGE,766.63,EXPENSE,,raw_expenses.csv:row_135
+TXN-2026-0136,09/04/2026,AMAZON RETAIL PURCHASE,1170.58,expense,,raw_expenses.csv:row_136
+TXN-2026-0137,2026/04/16,FLIPKART ONLINE ORDER,1920.69,expense,,raw_expenses.csv:row_137
+TXN-2026-0138,21-Apr-2026,MYNTRA APPAREL,2570.92,expense,,raw_expenses.csv:row_138
+TXN-2026-0139,2026-04-18,clove health clinic,507.04,EXPENSE,,raw_expenses.csv:row_139
+TXN-2026-0140,11/04/2026,CLOVE HEALTH CLINIC,1338.58,expense,,raw_expenses.csv:row_140
+TXN-2026-0141,2026/04/06,PVR CINEMAS TICKETS,538.68,expense,,raw_expenses.csv:row_141
+TXN-2026-0142,25-Apr-2026,PVR CINEMAS TICKETS,711.93,expense,,raw_expenses.csv:row_142
+TXN-2026-0143,2026-04-11,BOOKMYSHOW EVENT,903.62,EXPENSE,,raw_expenses.csv:row_143
+TXN-2026-0144,12/04/2026,bowling lounge weekend,742.52,expense,,raw_expenses.csv:row_144
+TXN-2026-0145,2026/04/29,BOWLING LOUNGE WEEKEND,784.79,expense,,raw_expenses.csv:row_145
+TXN-2026-0146,2026-04-30 23:55:00,SWIGGY MONTH END DINNER,525.00,expense,,raw_expenses.csv:row_146
+TXN-2026-0147,2026-04-01 00:05:00,METRO RAIL FIRST DAY PASS,250.00,expense,,raw_expenses.csv:row_147
+TXN-2026-0148,2026-04-18,COMMUNITY KIOSK #08,410.00,expense,,raw_expenses.csv:row_148
+TXN-2026-0149,2026/04/14,AMAZON RETAIL REFUND ORDER,420.00, refund ,,raw_expenses.csv:row_149
+TXN-2026-0150,24-Apr-2026,SWIGGY ORDER CANCELLATION REFUND,195.50,REFUND,,raw_expenses.csv:row_150
+TXN-2026-0151,2026-05-17,BESCOM ELECTRICITY BILL,"1,426.46",expense,,raw_expenses.csv:row_151
+TXN-2026-0152,03/05/2026,  AIRTEL FIBER BROADBAND  ,817.46,Expense,,raw_expenses.csv:row_152
+TXN-2026-0153,2026/05/15,INDANE GAS REFILL,"1,024.40",expense,,raw_expenses.csv:row_153
+TXN-2026-0154,03-May-2026,JIO POSTPAID MOBILE,499.71,Expense,,raw_expenses.csv:row_154
+TXN-2026-0155,2026-05-06,  NETFLIX MONTHLY PLAN  ,649.00,expense,,raw_expenses.csv:row_155
+TXN-2026-0156,22/05/2026,SPOTIFY PREMIUM,119.00,Expense,,raw_expenses.csv:row_156
+TXN-2026-0157,2026/05/10,YOUTUBE PREMIUM,149.00,expense,,raw_expenses.csv:row_157
+TXN-2026-0158,07-May-2026,  ICLOUD STORAGE PLAN  ,219.00,Expense,,raw_expenses.csv:row_158
+TXN-2026-0159,2026-05-19,reliance smart bazaar,1243.86,EXPENSE,,raw_expenses.csv:row_159
+TXN-2026-0160,05/05/2026,BIGBASKET GROCERY ORDER,497.50,expense,,raw_expenses.csv:row_160
+TXN-2026-0161,2026/05/19,DMART SUPERMARKET,600.44,expense,,raw_expenses.csv:row_161
+TXN-2026-0162,20-May-2026,BLINKIT FRESH MART,456.26,expense,,raw_expenses.csv:row_162
+TXN-2026-0163,2026-05-06,RELIANCE SMART BAZAAR,440.61,EXPENSE,,raw_expenses.csv:row_163
+TXN-2026-0164,30/05/2026,blinkit fresh mart,646.54,expense,,raw_expenses.csv:row_164
+TXN-2026-0165,2026/05/30,SWIGGY FOOD DELIVERY,413.95,expense,,raw_expenses.csv:row_165
+TXN-2026-0166,23-May-2026,ZOMATO DINING ORDER,306.82,expense,,raw_expenses.csv:row_166
+TXN-2026-0167,2026-05-21,SOCIAL CAFE DINNER,1399.48,EXPENSE,,raw_expenses.csv:row_167
+TXN-2026-0168,29/05/2026,ZOMATO DINING ORDER,345.63,expense,,raw_expenses.csv:row_168
+TXN-2026-0169,2026/05/30,zomato dining order,507.99,expense,,raw_expenses.csv:row_169
+TXN-2026-0170,25-May-2026,ZOMATO DINING ORDER,840.92,expense,,raw_expenses.csv:row_170
+TXN-2026-0171,2026-05-27,SOCIAL CAFE DINNER,1319.91,EXPENSE,,raw_expenses.csv:row_171
+TXN-2026-0172,10/05/2026,ZOMATO DINING ORDER,343.48,expense,,raw_expenses.csv:row_172
+TXN-2026-0173,2026/05/14,UBER TRIP CITY,471.42,expense,,raw_expenses.csv:row_173
+TXN-2026-0174,09-May-2026,hpcl fuel station,819.64,expense,,raw_expenses.csv:row_174
+TXN-2026-0175,2026-05-13,HPCL FUEL STATION,909.41,EXPENSE,,raw_expenses.csv:row_175
+TXN-2026-0176,09/05/2026,OLA CAB RIDE,128.52,expense,,raw_expenses.csv:row_176
+TXN-2026-0177,2026/05/14,FLIPKART ONLINE ORDER,1071.48,expense,,raw_expenses.csv:row_177
+TXN-2026-0178,26-May-2026,AMAZON RETAIL PURCHASE,994.29,expense,,raw_expenses.csv:row_178
+TXN-2026-0179,2026-05-23,decathlon sports gear,1778.32,EXPENSE,,raw_expenses.csv:row_179
+TXN-2026-0180,02/05/2026,MYNTRA APPAREL,1006.73,expense,,raw_expenses.csv:row_180
+TXN-2026-0181,2026/05/07,MYNTRA APPAREL,1844.64,expense,,raw_expenses.csv:row_181
+TXN-2026-0182,03-May-2026,1MG MEDICINE ORDER,395.64,expense,,raw_expenses.csv:row_182
+TXN-2026-0183,2026-05-13,1MG MEDICINE ORDER,885.55,EXPENSE,,raw_expenses.csv:row_183
+TXN-2026-0184,15/05/2026,bookmyshow event,904.66,expense,,raw_expenses.csv:row_184
+TXN-2026-0185,2026/05/05,BOWLING LOUNGE WEEKEND,869.64,expense,,raw_expenses.csv:row_185
+TXN-2026-0186,2026-05-31 23:55:00,SWIGGY MONTH END DINNER,535.00,expense,,raw_expenses.csv:row_186
+TXN-2026-0187,2026-05-01 00:05:00,METRO RAIL FIRST DAY PASS,250.00,expense,,raw_expenses.csv:row_187
+TXN-2026-0188,2026-05-18,UNKNOWN MERCHANT TXN 441,890.00,expense,,raw_expenses.csv:row_188
+TXN-2026-0189,22/05/2026,UNMAPPED POS TERMINAL 77,460.00,expense,,raw_expenses.csv:row_189
+TXN-2026-0190,14-May-2026,AMAZON RETAIL REFUND ORDER,-420.00, refund ,,raw_expenses.csv:row_190
+TXN-2026-0191,2026-05-24,SWIGGY ORDER CANCELLATION REFUND,195.50,REFUND,,raw_expenses.csv:row_191
+TXN-2026-0192,20/06/2026,BESCOM ELECTRICITY BILL,1347.10,Expense,,raw_expenses.csv:row_192
+TXN-2026-0193,2026/06/03,AIRTEL FIBER BROADBAND,940.76,expense,,raw_expenses.csv:row_193
+TXN-2026-0194,02-Jun-2026,  INDANE GAS REFILL  ,977.99,Expense,,raw_expenses.csv:row_194
+TXN-2026-0195,2026-06-19,JIO POSTPAID MOBILE,636.37,expense,,raw_expenses.csv:row_195
+TXN-2026-0196,25/06/2026,NETFLIX MONTHLY PLAN,649.00,Expense,,raw_expenses.csv:row_196
+TXN-2026-0197,2026/06/25,  SPOTIFY PREMIUM  ,119.00,expense,,raw_expenses.csv:row_197
+TXN-2026-0198,23-Jun-2026,YOUTUBE PREMIUM,149.00,Expense,,raw_expenses.csv:row_198
+TXN-2026-0199,2026-06-08,ICLOUD STORAGE PLAN,219.00,expense,,raw_expenses.csv:row_199
+TXN-2026-0200,15/06/2026,BLINKIT FRESH MART,214.99,expense,,raw_expenses.csv:row_200
+TXN-2026-0201,2026/06/21,BLINKIT FRESH MART,336.96,expense,,raw_expenses.csv:row_201
+TXN-2026-0202,25-Jun-2026,BIGBASKET GROCERY ORDER,1347.05,expense,,raw_expenses.csv:row_202
+TXN-2026-0203,2026-06-23,BLINKIT FRESH MART,384.20,EXPENSE,,raw_expenses.csv:row_203
+TXN-2026-0204,24/06/2026,reliance smart bazaar,747.74,expense,,raw_expenses.csv:row_204
+TXN-2026-0205,2026/06/08,DMART SUPERMARKET,1138.62,expense,,raw_expenses.csv:row_205
+TXN-2026-0206,23-Jun-2026,SOCIAL CAFE DINNER,1398.13,expense,,raw_expenses.csv:row_206
+TXN-2026-0207,2026-06-21,ZOMATO DINING ORDER,609.92,EXPENSE,,raw_expenses.csv:row_207
+TXN-2026-0208,19/06/2026,SOCIAL CAFE DINNER,1483.73,expense,,raw_expenses.csv:row_208
+TXN-2026-0209,2026/06/11,starbucks coffee,338.85,expense,,raw_expenses.csv:row_209
+TXN-2026-0210,16-Jun-2026,STARBUCKS COFFEE,403.70,expense,,raw_expenses.csv:row_210
+TXN-2026-0211,2026-06-18,OLA CAB RIDE,290.35,EXPENSE,,raw_expenses.csv:row_211
+TXN-2026-0212,23/06/2026,OLA CAB RIDE,150.53,expense,,raw_expenses.csv:row_212
+TXN-2026-0213,2026/06/04,METRO RAIL CARD RECHARGE,709.21,expense,,raw_expenses.csv:row_213
+TXN-2026-0214,23-Jun-2026,ola cab ride,231.75,expense,,raw_expenses.csv:row_214
+TXN-2026-0215,2026-06-06,OLA CAB RIDE,128.79,EXPENSE,,raw_expenses.csv:row_215
+TXN-2026-0216,17/06/2026,OLA CAB RIDE,340.06,expense,,raw_expenses.csv:row_216
+TXN-2026-0217,2026/06/16,UBER TRIP CITY,297.49,expense,,raw_expenses.csv:row_217
+TXN-2026-0218,24-Jun-2026,FLIPKART ONLINE ORDER,1689.88,expense,,raw_expenses.csv:row_218
+TXN-2026-0219,2026-06-14,decathlon sports gear,930.58,EXPENSE,,raw_expenses.csv:row_219
+TXN-2026-0220,26/06/2026,AMAZON RETAIL PURCHASE,2127.86,expense,,raw_expenses.csv:row_220
+TXN-2026-0221,2026/06/26,APOLLO PHARMACY,530.36,expense,,raw_expenses.csv:row_221
+TXN-2026-0222,27-Jun-2026,APOLLO PHARMACY,919.32,expense,,raw_expenses.csv:row_222
+TXN-2026-0223,2026-06-16,BOWLING LOUNGE WEEKEND,635.15,EXPENSE,,raw_expenses.csv:row_223
+TXN-2026-0224,29/06/2026,pvr cinemas tickets,452.82,expense,,raw_expenses.csv:row_224
+TXN-2026-0225,2026-06-30 23:55:00,SWIGGY MONTH END DINNER,545.00,expense,,raw_expenses.csv:row_225
+TXN-2026-0226,2026-06-01 00:05:00,METRO RAIL FIRST DAY PASS,250.00,expense,,raw_expenses.csv:row_226
+TXN-2026-0227,2026-06-18,STREET MARKET STALL 22,195.00,expense,,raw_expenses.csv:row_227
+TXN-2026-0228,14/06/2026,AMAZON RETAIL REFUND ORDER,420.00, refund ,,raw_expenses.csv:row_228
+TXN-2026-0229,2026/06/24,SWIGGY ORDER CANCELLATION REFUND,195.50,REFUND,,raw_expenses.csv:row_229
+TXN-2026-0001,2026/01/22,BESCOM ELECTRICITY BILL,"1,244.73",expense,,raw_expenses.csv:row_230
+TXN-2026-0011,2026-01-24,DMART SUPERMARKET,1459.84,EXPENSE,,raw_expenses.csv:row_231
+TXN-2026-0230,2026-03-15,CORRUPTED POS ENTRY,N/A,expense,,raw_expenses.csv:row_232
+TXN-2026-0231,2026-04-12,BLANK AMOUNT ENTRY,,expense,,raw_expenses.csv:row_233
+TXN-2026-0232,2026-05-10,ZERO VALUE TEST AUTH,0.00,expense,,raw_expenses.csv:row_234
+TXN-2026-0233,2026-02-30,INVALID CALENDAR DATE RECORD,350.00,expense,,raw_expenses.csv:row_235

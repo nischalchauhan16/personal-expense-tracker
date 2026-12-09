@@ -1,0 +1,57 @@
+erDiagram
+    DIM_DATE ||--o{ FACT_TRANSACTIONS : "date_key (1:N)"
+    DIM_CATEGORY ||--o{ FACT_TRANSACTIONS : "category_id (1:N)"
+    DIM_CATEGORY ||--o{ FACT_BUDGET : "category_id (1:N)"
+    DIM_CATEGORY ||--o{ BUDGET_BREACH_LOG : "category_id (1:N)"
+
+    DIM_DATE {
+        NUMBER date_key PK "YYYYMMDD"
+        DATE full_date UK
+        NUMBER year_num
+        NUMBER quarter_num
+        NUMBER month_num
+        VARCHAR2 year_month "YYYY-MM"
+        VARCHAR2 month_name
+        NUMBER day_of_month
+        CHAR is_month_end "Y/N"
+    }
+
+    DIM_CATEGORY {
+        NUMBER category_id PK "99 = Uncategorised"
+        VARCHAR2 category_name UK
+        VARCHAR2 category_group
+        CHAR is_essential "Y/N"
+    }
+
+    FACT_BUDGET {
+        NUMBER budget_id PK
+        VARCHAR2 year_month UK
+        NUMBER category_id FK
+        NUMBER budget_amount
+    }
+
+    FACT_TRANSACTIONS {
+        VARCHAR2 transaction_id PK
+        NUMBER date_key FK
+        NUMBER category_id FK
+        VARCHAR2 description_raw
+        VARCHAR2 description_clean
+        VARCHAR2 transaction_type "EXPENSE/REFUND"
+        NUMBER gross_amount
+        NUMBER net_amount "+expense / -refund"
+        VARCHAR2 source_reference "Traceability"
+        CHAR is_uncategorised "Y/N"
+    }
+
+    BUDGET_BREACH_LOG {
+        NUMBER breach_id PK
+        VARCHAR2 year_month UK
+        NUMBER category_id FK
+        VARCHAR2 category_name
+        NUMBER actual_net_spend
+        NUMBER budget_amount
+        NUMBER variance_amount
+        NUMBER utilisation_pct
+        CHAR breach_flag "Y/N"
+        VARCHAR2 status_label "BREACH/WARNING/WITHIN_BUDGET"
+    }

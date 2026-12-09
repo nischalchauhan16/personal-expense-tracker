@@ -1,0 +1,79 @@
+-- =============================================================================
+-- Project No. 9: Personal Expense Tracker and Budget Dashboard
+-- File: powerbi/dax_measures.dax
+-- Purpose: Core DAX KPI & Reconciliation Measures for Power BI Desktop
+-- =============================================================================
+
+-- 1. Total Net Spend (applies documented sign convention: Expense +, Refund -)
+Total Monthly Spend =
+SUM ( 'fact_transactions'[net_amount] )
+
+-- 2. Gross Expense Total (before refund offsets)
+Gross Expense =
+CALCULATE (
+    SUM ( 'fact_transactions'[gross_amount] ),
+    'fact_transactions'[transaction_type] = "EXPENSE"
+)
+
+-- 3. Retained Refund Total
+Refund Recovery Total =
+CALCULATE (
+    SUM ( 'fact_transactions'[gross_amount] ),
+    'fact_transactions'[transaction_type] = "REFUND"
+)
+
+-- 4. Configured Budget for Selected Month & Category Scope
+Configured Budget =
+SUM ( 'fact_budget'[budget_amount] )
+
+-- 5. Budget Utilisation (%)
+Budget Utilisation % =
+DIVIDE ( [Total Monthly Spend], [Configured Budget], BLANK () )
+
+-- 6. Budget Variance (Spend minus Budget; positive = overspend)
+Budget Variance =
+[Total Monthly Spend] - [Configured Budget]
+
+-- 7. PL/SQL-Aligned Budget Breach Count
+Breached Category-Months =
+CALCULATE (
+    COUNTROWS ( 'budget_breach_summary' ),
+    'budget_breach_summary'[breach_flag] = "Y"
+)
+
+-- 8. Budget Breach Status Badge Text
+Budget Breach Status =
+VAR ActualSpend = [Total Monthly Spend]
+VAR BudgetAmt   = [Configured Budget]
+VAR Util        = DIVIDE ( ActualSpend, BudgetAmt, 0 )
+RETURN
+IF (
+    ISBLANK ( BudgetAmt ) || BudgetAmt <= 0,
+    "NO BUDGET",
+    IF (
+        ActualSpend > BudgetAmt,
+        "BREACH",
+        IF ( Util >= 0.85, "WARNING", "WITHIN BUDGET" )
+    )
+)
+
+-- 9. Uncategorised Transactions Count & Share
+Uncategorised Count =
+CALCULATE (
+    COUNTROWS ( 'fact_transactions' ),
+    'fact_transactions'[is_uncategorised] = "Y"
+)
+
+Uncategorised Spend =
+CALCULATE (
+    [Total Monthly Spend],
+    'fact_transactions'[is_uncategorised] = "Y"
+)
+
+-- 10. Dynamic Empty-State Message for Filtered Visuals
+Empty State Message =
+IF (
+    COUNTROWS ( 'fact_transactions' ) = 0,
+    "No transactions match the selected Month / Category filter.",
+    BLANK ()
+)

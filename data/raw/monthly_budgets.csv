@@ -1,0 +1,49 @@
+budget_id,year_month,category_id,category_name,budget_amount
+1,2026-01,1,Groceries,8500.00
+2,2026-01,2,Dining & Food,5000.00
+3,2026-01,3,Transport,3500.00
+4,2026-01,4,Utilities,4500.00
+5,2026-01,5,Shopping,6000.00
+6,2026-01,6,Healthcare,3000.00
+7,2026-01,7,Entertainment,2500.00
+8,2026-01,8,Subscriptions,1800.00
+9,2026-02,1,Groceries,8500.00
+10,2026-02,2,Dining & Food,5000.00
+11,2026-02,3,Transport,3500.00
+12,2026-02,4,Utilities,4500.00
+13,2026-02,5,Shopping,6000.00
+14,2026-02,6,Healthcare,3000.00
+15,2026-02,7,Entertainment,2500.00
+16,2026-02,8,Subscriptions,1800.00
+17,2026-03,1,Groceries,8500.00
+18,2026-03,2,Dining & Food,5000.00
+19,2026-03,3,Transport,3500.00
+20,2026-03,4,Utilities,4500.00
+21,2026-03,5,Shopping,6000.00
+22,2026-03,6,Healthcare,3000.00
+23,2026-03,7,Entertainment,2500.00
+24,2026-03,8,Subscriptions,1800.00
+25,2026-04,1,Groceries,8500.00
+26,2026-04,2,Dining & Food,5000.00
+27,2026-04,3,Transport,3500.00
+28,2026-04,4,Utilities,4500.00
+29,2026-04,5,Shopping,6000.00
+30,2026-04,6,Healthcare,3000.00
+31,2026-04,7,Entertainment,2500.00
+32,2026-04,8,Subscriptions,1800.00
+33,2026-05,1,Groceries,8500.00
+34,2026-05,2,Dining & Food,5000.00
+35,2026-05,3,Transport,3500.00
+36,2026-05,4,Utilities,4500.00
+37,2026-05,5,Shopping,6000.00
+38,2026-05,6,Healthcare,3000.00
+39,2026-05,7,Entertainment,2500.00
+40,2026-05,8,Subscriptions,1800.00
+41,2026-06,1,Groceries,8500.00
+42,2026-06,2,Dining & Food,5000.00
+43,2026-06,3,Transport,3500.00
+44,2026-06,4,Utilities,4500.00
+45,2026-06,5,Shopping,6000.00
+46,2026-06,6,Healthcare,3000.00
+47,2026-06,7,Entertainment,2500.00
+48,2026-06,8,Subscriptions,1800.00

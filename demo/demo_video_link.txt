@@ -1,0 +1,5 @@
+# Demo Video Link (Project No. 9 — Personal Expense Tracker & Budget Dashboard)
+# Replace the placeholder URL below with your uploaded Loom / YouTube / Google Drive link before HCL portal submission.
+DEMO_VIDEO_URL=https://github.com/<your-username>/personal-expense-tracker#demo-walkthrough
+LOCAL_INTERACTIVE_PREVIEW=docs/dashboard_preview.html
+WALKTHROUGH_SCRIPT=demo/demo_walkthrough_script.md

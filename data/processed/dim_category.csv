@@ -1,0 +1,10 @@
+category_id,category_name,category_group,is_essential
+1,Groceries,Essentials,Y
+2,Dining & Food,Lifestyle,N
+3,Transport,Essentials,Y
+4,Utilities,Essentials,Y
+5,Shopping,Lifestyle,N
+6,Healthcare,Health,Y
+7,Entertainment,Lifestyle,N
+8,Subscriptions,Lifestyle,N
+99,Uncategorised,Unmapped,N
